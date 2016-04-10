@@ -11,7 +11,7 @@ As user we mean any possible Candidate, Authority or Recruiter, as well as admin
 |DELETE|`/user/{id}`|id: user's id/username||User|202|deactivates a user|
 |POST|`/user/{id}/pub-key`|id: user's id/username|String|String|201|set public key for a user|
 |GET|`/user/{id}/pub-key`|id: user's id/username||String|200|get public key for a user|
-|GET|`/user/{id}/title`|id: user's id/username||List<Title>|200|retrieves user's title|
+|GET|`/user/{id}/title`|id: user's id/username||List\<Title\>|200|retrieves user's title|
 
 ## Title
 Titles can be registered on behalf of other users. In such a case, the user owning the Title is not the same described in the profile.
