@@ -21,6 +21,8 @@ Titles can be registered on behalf of other users. In such a case, the user owni
 |---|---|---|---|---|---|---|
 |POST|`/title`||TitleRequest|Title|201|registers a title for a user; a user can register on behalf of another user|
 |GET|`/title/{id}`|id: title's id||Title|200|retrieves a title|
+|PUT|`/title/{id}`|id: title's id|Title|Title|202|modifies an unverified title|
+|DELETE|`/title/{id}`|id: title's id||Title|202|deactivates an unverified title|
 
 ## Verification
 
