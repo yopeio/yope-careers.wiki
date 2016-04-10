@@ -20,12 +20,14 @@ Titles can be registered on behalf of other users. In such a case, the user owni
 |Method|Path|Parameters|Request Body|Response|Status|Description|
 |---|---|---|---|---|---|---|
 |POST|`/title`||TitleRequest|Title|201|registers a title for a user; a user can register on behalf of another user|
+|GET|`/title/{id}`|id: title's id||Title|200|retrieves a title|
 
 ## Verification
 
 |Method|Path|Parameters|Request Body|Response|Status|Description|
 |---|---|---|---|---|---|---|
 |POST|`/title/{id}/verification`|id: title's id|VerificationRequest|Verification|202|registers a request for verification|
+|GET|`/title/{id}/verification`|id: title's id||Verification|202|retrieves a request for verification|
 |PUT|`/title/{id}/verification`|id: title's id|Verification|Verification|202|confirms a request for verification|
 |DELETE|`/title/{id}/verification`|id: title's id||Verification|202|revokes a request for verification|
 
