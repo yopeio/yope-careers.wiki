@@ -6,6 +6,7 @@ As user we mean any possible Candidate, Authority or Recruiter, as well as admin
 |Method|Path|Parameters|Request Body|Response|Status|Description|
 |---|---|---|---|---|---|---|
 |POST|`/user`|   |UserRequest|User|201|creates a new User|
+|GET|`/user/search`|   |Query|List\<User\>|200|Basic search for Users|
 |GET|`/user/{id}`|id: user's id/username||User|200|retrieves a user|
 |PUT|`/user/{id}`|id: user's id/username|User|User|202|modifies a user|
 |DELETE|`/user/{id}`|id: user's id/username||User|202|deactivates a user|
