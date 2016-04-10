@@ -5,3 +5,4 @@ Welcome to the yope-careers wiki!
 ## UML Diagrams
 
 * [Sequence Diagrams](Sequence Diagrams)
+* [Class Diagrams](Class Diagrams)
